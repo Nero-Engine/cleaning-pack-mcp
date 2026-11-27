@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/cleaning-pack",
+  "title": "Cleaning Pack",
+  "description": "Cleaning, carpet, pressure washing, window and gutter quotes and UK rules for cleaners' AI",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/cleaning-pack-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://cleaning-pack.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cleaning-pack.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
