@@ -1,5 +1,7 @@
 # Cleaning Pack
 
+[![Cleaning Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack)
+
 Free tools a UK cleaning business's AI assistant uses on the job: hours and prices for regular, deep, end of tenancy and after builders cleans, carpet and upholstery cleaning, pressure washing with water, sand and sealer, window and gutter cleaning with work at height checks, chemical never mix checks and COSHH, and waste carrier and dirty water rules.
 
 **Endpoint:** `https://cleaning-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
