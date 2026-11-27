@@ -1,0 +1,12 @@
+{
+  "name": "cleaning-pack",
+  "version": "1.0.0",
+  "description": "Cleaning, carpet, pressure washing, window and gutter quotes and UK rules for cleaners' AI",
+  "mcpServers": {
+    "cleaning-pack": {
+      "httpUrl": "https://cleaning-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
