@@ -1,7 +1,7 @@
 {
   "name": "cleaning-pack",
-  "version": "1.0.0",
-  "description": "Cleaning, carpet, pressure washing, window and gutter quotes and UK rules for cleaners' AI",
+  "version": "1.1.1",
+  "description": "Live waste carrier register and food hygiene rating lookups, plus UK cleaning job quotes and rules",
   "mcpServers": {
     "cleaning-pack": {
       "httpUrl": "https://cleaning-pack.nerolabs.workers.dev/mcp",
