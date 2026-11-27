@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Nero-Engine/cleaning-pack",
   "title": "Cleaning Pack",
-  "description": "Cleaning, carpet, pressure washing, window and gutter quotes and UK rules for cleaners' AI",
-  "version": "1.0.0",
+  "description": "Live waste carrier register and food hygiene rating lookups, plus UK cleaning job quotes and rules",
+  "version": "1.1.1",
   "repository": {
     "url": "https://github.com/Nero-Engine/cleaning-pack-mcp",
     "source": "github"
