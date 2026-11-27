@@ -1,7 +1,5 @@
 # Cleaning Pack
 
-[![Cleaning Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack)
-
 Free tools a UK cleaning business's AI assistant uses on the job: hours and prices for regular, deep, end of tenancy and after builders cleans, carpet and upholstery cleaning, pressure washing with water, sand and sealer, window and gutter cleaning with work at height checks, chemical never mix checks and COSHH, and waste carrier and dirty water rules.
 
 **Endpoint:** `https://cleaning-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -21,6 +19,8 @@ Free tools a UK cleaning business's AI assistant uses on the job: hours and pric
 | `quote_windows_and_gutters` | Window and gutter cleaning quote with work at height checks. Prices window cleaning, gutter clearing or both. |
 | `chemical_safety_check` | Cleaning chemicals: never mix and COSHH check. Checks a list of cleaning products (names or ingredients, for example "thick bleach", "limescale remover", "oven cleaner", "patio biocide") for what each one is, its hazards, PPE and surfaces never to use it on, and every dangerous pair (bleach with acid gi... |
 | `waste_and_water_rules` | Waste carrier, dirty water and hosepipe ban rules. Says whether a UK cleaning business needs a waste carrier registration and which tier (upper tier to take any customer's waste away, lower tier for only its own), with the regulator's registration and search links for England, Wales, Scotland or Northern Ir... |
+| `waste_carrier_check` | Live check of the Environment Agency waste carrier register. Searches the Environment Agency public register of waste carriers, brokers and dealers (England) live, by registration number (for example CBDU123456) or business name with an optional postcode. |
+| `food_business_check` | Live food hygiene rating of a food business client. Looks up a cafe, restaurant, pub, takeaway or other food business live on the Food Standards Agency ratings service by name and postcode: its current rating (0 to 5), date of inspection, hygiene, structural and management scores (lower is better) and counci... |
 | `trade_profile` | Check the cleaning business's details. Checks the cleaning business's own details (Nero Trade Profile v1: trading name, Companies House number, trade body or scheme and number such as BICS, FWC or NCCA, postcode, contact, Nero Work services) and returns them cleaned, with a stable `nero_trade_re... |
 
 Every tool carries a plain title and the read-only, destructive and open-world hints, so your AI app can ask before anything that changes data.
@@ -37,8 +37,6 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http cleaning-pack https://cleaning-pack.nerolabs.workers.dev/mcp`
-- **Cline:** add `"cleaning-pack": { "type": "streamableHttp", "url": "https://cleaning-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
-- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/cleaning-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json
