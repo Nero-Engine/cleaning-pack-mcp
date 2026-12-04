@@ -1,5 +1,7 @@
 # Cleaning Pack
 
+[![Cleaning Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/cleaning-pack)
+
 Free tools a UK cleaning business's AI assistant uses on the job: hours and prices for regular, deep, end of tenancy and after builders cleans, carpet and upholstery cleaning, pressure washing with water, sand and sealer, window and gutter cleaning with work at height checks, chemical never mix checks and COSHH, and waste carrier and dirty water rules.
 
 **Endpoint:** `https://cleaning-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -37,6 +39,8 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http cleaning-pack https://cleaning-pack.nerolabs.workers.dev/mcp`
+- **Cline:** add `"cleaning-pack": { "type": "streamableHttp", "url": "https://cleaning-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
+- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/cleaning-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json
